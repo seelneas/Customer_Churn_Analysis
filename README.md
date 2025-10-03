@@ -10,32 +10,12 @@ The ultimate goal is to provide **actionable insights** and **recommendations** 
 - Evaluate model performance using standard metrics
 - Provide insights to improve customer retention strategies
 
-## Features
-
-- Real-time stock price fetch (AAPL only).  
-- Chart generation with matplotlib.  
-- AI-generated captions & financial summaries with news context.  
-- Auto hashtags.  
-- Scheduled auto-posting every 6 hours, Mon–Fri.  
-- Database logging for posted content.  
-
-## Project Structure
-
-- `telegram_bot.py` — Main bot logic and posting loop
-- `ai_helper.py` — AI caption and summary generation
-- `db_helper.py` — SQLite logging
-- `logger.py` — Rotating file logger
-- `config.py` — Loads environment variables
-- `charts/` — (optional) Chart images
-- `data/stock_bot.db` — SQLite database
-- `logs/stock_bot.log` — Log file
 
 ## Installation Setup
 
 1. **Clone the repository**  
    ```sh
-   git clone https://github.com/seelneas/Automated-AI-Posting-Agent.git
-   ```
+   git clone https://github.com/seelneas/Customer_Churn_Analysis.git
 2. **Create a virtual environment**
     ```sh
         python3 -m venv venv
@@ -57,7 +37,7 @@ The ultimate goal is to provide **actionable insights** and **recommendations** 
 
 5. **Use the Jupyter Notebook**
     ```sh
-        jupyter notebook notebooks/churn_analysis.ipynb
+    jupyter notebook notebooks/churn_analysis.ipynb
     ```
 
 ## Future Improvements
